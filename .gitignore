@@ -20,3 +20,6 @@ Thumbs.db
 *.tmp
 *.log
 ~$*
+.obsidian/app.json
+.obsidian/appearance.json
+.obsidian/core-plugins.json
