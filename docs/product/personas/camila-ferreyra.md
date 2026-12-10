@@ -4,6 +4,7 @@
 
 - **Role:** socia fundadora de un estudio de diseño y desarrollo web de 12 personas que trabaja para clientes corporativos
 - **Type:** negative
+- **Source:** synthetic, ajustada el 2026-12-09 con la encuesta (ver "Evidencia")
 - **Age range:** 30–39
 - **Location:** Montevideo, Uruguay; equipo 100% remoto
 - **Industry:** servicios digitales / agencia
@@ -37,4 +38,23 @@
 
 ## Por qué queda fuera del alcance
 
-Se parece a una usuaria (tiene licencias y participa en reuniones de Teams), pero su cuenta es de menos de 100 licencias, no convoca reuniones en Teams y su equipo ya eligió otras herramientas. Diseñar la colaboración en reuniones para ella llevaría a competir con Slack y Notion en un segmento que no es el que concentra las licencias ni el que podría pagar Premium → Max. Su caso sirve como frontera: si una solución la conquista a ella, probablemente se está diseñando para la persona equivocada.
+Se parece a una usuaria (tiene licencias y participa en reuniones de Teams), pero su cuenta es de menos de 100 licencias, no convoca reuniones en Teams y su equipo ya eligió otras herramientas. Diseñar la colaboración en reuniones para ella como cuenta llevaría a competir con Slack y Notion en un segmento que no es el que concentra las licencias ni el que podría pagar Premium → Max.
+
+Queda afuera como cuenta, no como participante. Como invitada en el Teams de sus clientes es la contraparte de quien conduce sesiones con externos ([Marcela Rincón](marcela-rincon.md)): lo que ella no puede abrir o editar es lo que hace que esa persona mude la sesión a otra herramienta.
+
+Su caso sirve como frontera en dos sentidos. Si una solución la conquista como compradora, probablemente se está diseñando para la persona equivocada. Si una solución para sesiones con clientes no le funciona a ella como invitada, no resuelve el problema de quien la invita.
+
+## Evidencia
+
+- **Fuente:** docs/product/evidence/surveys/2026-12-07-1849-sesion-de-trabajo-fuera-de-teams.csv (36 respuestas calificadas, direccional).
+- **No observada, por diseño.** El filtro descalifica a las cuentas de menos de 100 personas (R008). El tipo `negative` no se puede evaluar con esta encuesta y queda como estaba.
+- **Qué se apoya en la encuesta, visto desde quien la invita:**
+  - **El invitado no puede editar ni ver.** Coincide con su frustración de no poder abrir archivos ni ver el chat.
+    > "Los del cliente entraban como invitados y no podian editar nada" — R002
+
+    > "Whiteboard con gente de afuera directamente no funcionaba, y las notas de Loop despues no las podia compartir con ellos" — R022
+  - **La otra organización muchas veces no trabaja en Teams.**
+    > "La mitad de mis sesiones son en Zoom o Meet porque el cliente no usa Teams" — R011
+
+    > "el cliente no tiene Teams, usan Google" — R034
+- **Sin evidencia todavía (sigue siendo hipótesis):** todo lo demás. Nadie con su perfil respondió la encuesta.

@@ -1,11 +1,20 @@
 ---
 created: 2026-12-03 19:32
-status: framed
+status: discarded
 segment: Cuentas Business Premium de 100+ licencias, sector tecnología, operación en 3+ países, facturación > USD 100M (12.400 cuentas, 2,1 M licencias); Team Leads y mandos medios que convocan y conducen sesiones de trabajo
 personas: valeria-sosa, jorge-medina, ricardo-paz, camila-ferreyra
 ---
 
 # Oportunidad: la sesión de trabajo se muda fuera de la reunión
+
+## Descartada el 2026-12-09
+
+- **Motivo:** su creencia de valor (#1) quedó contradicha. En 9 de 11 entrevistas en perfil la herramienta de la sesión ya estaba elegida por costumbre, estándar, dueño del documento o continuidad. Salir de Teams no es un problema para quien conduce. Evidencia: docs/product/evidence/insights/2026-12-09-1838-sesion-de-trabajo-fuera-de-teams.md y docs/product/evidence/insights/2026-12-09-1814-sesion-de-trabajo-fuera-de-teams.md.
+- **Qué sigue vivo:** la mitad del problema que hablaba del después de la reunión pasa a [lo decidido en la sesión de trabajo se registra a mano después](../decisiones-dispersas-despues-de-la-reunion/brief.md).
+- **Qué queda sin dueño:** la carga de reuniones, que fue lo más nombrado en las entrevistas (5 de 12), no está enmarcada como oportunidad.
+- **Pendientes que se heredan:** el cruce de datos propios de la contraseñal y las conversaciones con compradores de IT pasan a la agenda de la oportunidad nueva.
+
+El resto del brief queda como se escribió el 2026-12-03, para el registro.
 
 En las cuentas Premium de tecnología distribuidas en varios países, el trabajo que se hace en la reunión (tablero, documento, priorización) vive en herramientas externas. Quien la convoca pierde el arranque en accesos y pantallas compartidas, y el después en reconstruir lo decidido. Es ahora porque hay 4.700 pedidos del segmento en 12 meses, el upgrade a Max está estancado en 3,1% y CollabCon es en 5 meses.
 
@@ -19,15 +28,15 @@ En las cuentas Premium de tecnología distribuidas en varios países, el trabajo
 
 ## Señales
 
-| Señal | Procedencia | Fuente |
-|---|---|---|
-| "Colaboración durante reuniones" es la 3.ª categoría del portal de feedback: 4.700 pedidos del segmento en 12 meses (editar un documento entre varios durante la llamada, votar o priorizar en vivo, no salir de Teams) | real | Portal de feedback, datos del segmento (brief del caso AFPM26C, verificado) |
-| El 22% de los comentarios negativos post-reunión del segmento menciona la colaboración en vivo ("terminamos en otra herramienta", "la pizarra es difícil de encontrar", "pierdo tiempo pasando lo decidido a un documento") | survey | Encuestas post-reunión del segmento (verificado) |
-| Enlace a Miro, Mural o FigJam en el 38% de las reuniones de más de 5 participantes; la actividad en Teams cae mientras tanto | real | Telemetría del segmento (verificado) |
-| Whiteboard se abre en el 6% de las reuniones; la mitad se cierra antes de 2 minutos | real | Telemetría del segmento (verificado) |
-| Upgrade Premium → Max en 12 meses: 3,1% de las cuentas del segmento (2,4% en la base general) | real | Datos del segmento (verificado) |
-| "Colaboración" aparece en conversaciones de renovación sobre Max, **sin conteo** | real | Ventas (verificado; no cuantificado) |
-| Unos 10 minutos perdidos en permisos al inicio; 30–40 minutos de minuta por reunión clave; licencias de Miro duplicadas con Teams | synthetic | docs/product/personas/valeria-sosa.md, jorge-medina.md, ricardo-paz.md |
+| Señal                                                                                                                                                                                                                       | Procedencia | Fuente                                                                      |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- | --------------------------------------------------------------------------- |
+| "Colaboración durante reuniones" es la 3.ª categoría del portal de feedback: 4.700 pedidos del segmento en 12 meses (editar un documento entre varios durante la llamada, votar o priorizar en vivo, no salir de Teams)     | real        | Portal de feedback, datos del segmento (brief del caso AFPM26C, verificado) |
+| El 22% de los comentarios negativos post-reunión del segmento menciona la colaboración en vivo ("terminamos en otra herramienta", "la pizarra es difícil de encontrar", "pierdo tiempo pasando lo decidido a un documento") | survey      | Encuestas post-reunión del segmento (verificado)                            |
+| Enlace a Miro, Mural o FigJam en el 38% de las reuniones de más de 5 participantes; la actividad en Teams cae mientras tanto                                                                                                | real        | Telemetría del segmento (verificado)                                        |
+| Whiteboard se abre en el 6% de las reuniones; la mitad se cierra antes de 2 minutos                                                                                                                                         | real        | Telemetría del segmento (verificado)                                        |
+| Upgrade Premium → Max en 12 meses: 3,1% de las cuentas del segmento (2,4% en la base general)                                                                                                                               | real        | Datos del segmento (verificado)                                             |
+| "Colaboración" aparece en conversaciones de renovación sobre Max, **sin conteo**                                                                                                                                            | real        | Ventas (verificado; no cuantificado)                                        |
+| Unos 10 minutos perdidos en permisos al inicio; 30–40 minutos de minuta por reunión clave; licencias de Miro duplicadas con Teams                                                                                           | synthetic   | docs/product/personas/valeria-sosa.md, jorge-medina.md, ricardo-paz.md      |
 
 **Salvedades de lectura:**
 
