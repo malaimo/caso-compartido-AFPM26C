@@ -13,7 +13,7 @@ Hay dos alternativas en prueba, en paralelo: A2 `borrador-de-decisiones` y A3 `c
 
 ## T1. borrador-de-decisiones: borrador generado con IA tras una sesión real
 
-- **Test status:** ready
+- **Test status:** analyzed
 - **Designed:** 2026-12-10
 - **Belief under test:** #8 "Quien registra lo decidido corrige el borrador reconciliado y lo publica sin volver a recorrer el tablero, el chat y los comentarios uno por uno, y le lleva menos que armarlo a mano." En esta prueba el borrador suma una cuarta fuente: la transcripción de la reunión.
 - **Risk:** [value]
@@ -58,4 +58,39 @@ Hay dos alternativas en prueba, en paralelo: A2 `borrador-de-decisiones` y A3 `c
 
 ## Results
 
+### T1. borrador-de-decisiones: `inconclusive`
+
+- **Analizado:** 2026-12-10. Datos: [data-capturada.md](materials/t1-borrador-de-decisiones/data-capturada.md).
+- **Con quién y cuántos:** 5 planificados, 5 corridos entre el 2026-12-15 y el 2027-01-14. Valen como diseñadas 3 corridas (P01, P02 y P04; las tres registran por encargo). No cuentan para el umbral:
+  - P03: la observadora respondió una pregunta de contenido sobre el ítem 4, y la transcripción llegó sin los primeros 20 minutos de la sesión.
+  - P05: el borrador se entregó a los 34 minutos (límite: 30). La cuenta sería Business Standard con unas 70 personas, fuera del segmento; no se verificó.
+- **Procedencia:** `real` (P01 a P04). P05 queda sin procedencia hasta verificar la cuenta; fuera del segmento es `synthetic`.
+- **Observado:**
+
+| | (a) publica el borrador | (b) fuentes | (c) tiempo sobre base | Pasa | Cambios sobre el borrador |
+|---|---|---|---|---|---|
+| P01 | sí | sí: 1 ítem sin marca, ninguna entera | sí: 36 de 75 min | sí | 3 de 11 |
+| P02 | sí | sí: 2 ítems sin marca y una apertura sin identificar, ninguna entera | sí: 19 de 40 min | sí | 3 de 9 (un tercio justo: no es defectuoso) |
+| P03 | sí | sí: ningún ítem sin marca | sí: 21 de 45 min | no cuenta | 2 de 8 |
+| P04 | no: armó la minuta del cliente aparte | no: leyó la transcripción entera | sí: 42 de 90 min | no | 7 de 12: defectuoso |
+| P05 | sí | sí: 1 ítem sin marca | sí: 25 de 60 min | no cuenta | 1 de 7 |
+
+- **Contra el umbral:** pasan 2 de 3 corridas válidas. "4 de 5" no se puede leer con 3. Contadas las cinco como están anotadas serían 4 de 5. Borradores defectuosos: 1 (P04).
+- **Además:**
+  - Las marcas de contradicción dirigieron la revisión: abrieron una fuente para 11 de los 12 ítems marcados.
+  - 7 de las 10 correcciones fueron al responsable (P01, P04, P05).
+  - En 3 de 5 el borrador omitió decisiones (4 agregadas). La de P03 coincide con la transcripción incompleta.
+  - P04 publica una minuta para el cliente, en la plantilla del cliente. Redactar para el cliente quedó fuera de la prueba. Es un solo caso.
+  - P01 y P02 cumplen (c) por 1,5 y 1 minuto, contra un tiempo de base recordado, no medido.
+- **Huecos de captura:** P04 sin hora de entrega del borrador. P02 con una apertura del tablero sin hora ni ítem (en el peor caso sigue cumpliendo (b)). No quedó anotado, por participante, el consentimiento escrito ni que la salida no se editó a mano.
+- **Decisión:** ninguna sobre A2. La prueba se completa como fue diseñada.
+
+### T2. cierre-con-decisiones: `not run`
+
+Sin resultados. Sigue `ready`.
+
 ## Decision
+
+- **A2 `borrador-de-decisiones`: sin decisión.** T1 salió `inconclusive`. Se completa como fue diseñada con 2 participantes más del segmento, con la cuenta verificada antes de la sesión, el mismo prompt y el mismo modelo, dentro de la ventana (2027-01-22). Con P01 y P02 pasando y P04 no: `continue` si pasan los dos nuevos, `change` si pasa uno o ninguno. `discard` ya no es posible.
+- **A3 `cierre-con-decisiones`: sin decisión.** T2 no corrió.
+- **Entre A2 y A3:** todavía no hay nada que comparar.
